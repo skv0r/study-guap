@@ -219,7 +219,7 @@ export async function search(pool,filters={}) {
 
 export async function bootstrap(pool,user) {
   return transaction(pool,async c=>({
-    stations:await rows(c,'SELECT * FROM coursework.stations ORDER BY name'),
+    stations:await rows(c,"SELECT s.* FROM coursework.stations s WHERE EXISTS (SELECT 1 FROM coursework.trips t WHERE t.status='published' AND t.departure_at>now() AND s.id IN (t.departure_station_id,t.arrival_station_id)) ORDER BY s.name"),
     trips:await rows(c,`${tripSelect} WHERE t.status='published' AND t.departure_at>now() ORDER BY t.departure_at`),
     roles:user ? await contexts(c,user.id) : [], user:user ? {id:user.id,email:user.email??'',name:user.name??user.user_metadata?.full_name??user.email??''}:null,
   }),{readOnly:true});

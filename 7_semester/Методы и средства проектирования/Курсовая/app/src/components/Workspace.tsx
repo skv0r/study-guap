@@ -19,7 +19,8 @@ const tabs: Record<Exclude<Role, 'passenger'>, Tab[]> = {
 };
 type Column = { label: string; render: (row: Row) => ReactNode };
 function DataTable({ rows, columns, actions, empty = 'Записей пока нет' }: { rows: Row[]; columns: Column[]; actions?: (row: Row) => ReactNode; empty?: string }) {
-  return rows.length ? <div className="table-scroll"><table><thead><tr>{columns.map(c => <th key={c.label}>{c.label}</th>)}{actions ? <th><span className="sr-only">Действия</span></th> : null}</tr></thead><tbody>{rows.map((row, i) => <tr key={id(row) || i}>{columns.map(c => <td key={c.label}>{c.render(row)}</td>)}{actions ? <td className="table-actions">{actions(row)}</td> : null}</tr>)}</tbody></table></div> : <Empty title={empty}>Создайте первую запись с помощью формы. Здесь отображаются данные сервера.</Empty>;
+  const [visible, setVisible] = useState(8);
+  return rows.length ? <><div className="table-scroll"><table><thead><tr>{columns.map(c => <th key={c.label}>{c.label}</th>)}{actions ? <th><span className="sr-only">Действия</span></th> : null}</tr></thead><tbody>{rows.slice(0, visible).map((row, i) => <tr key={id(row) || i}>{columns.map(c => <td key={c.label}>{c.render(row)}</td>)}{actions ? <td className="table-actions">{actions(row)}</td> : null}</tr>)}</tbody></table></div>{rows.length > visible ? <button className="button secondary" type="button" onClick={() => setVisible(n => n + 8)}>Показать ещё ({rows.length - visible})</button> : null}</> : <Empty title={empty}>Создайте первую запись с помощью формы. Здесь отображаются данные сервера.</Empty>;
 }
 const text = (label: string, key: string): Column => ({ label, render: row => value(row, key) || '—' });
 const status: Column = { label: 'Статус', render: row => <Status status={row.status ?? ('closed_at' in row ? (row.closed_at ? 'closed' : 'open') : undefined)} /> };
