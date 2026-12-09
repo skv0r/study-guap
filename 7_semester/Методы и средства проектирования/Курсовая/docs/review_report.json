@@ -1,5 +1,5 @@
 {
-  "pages": 49,
+  "pages": 53,
   "headings": [
     "ВВЕДЕНИЕ",
     "1 Описание предметной области",
@@ -27,18 +27,20 @@
     "Рисунок 3 — Физическая ER-модель: перевозка",
     "Рисунок 4 — Физическая ER-модель: билеты и работа станции",
     "Рисунок 5 — Физическая ER-модель: профили и аудит",
-    "Рисунок 6 — Архитектура прототипа",
-    "Рисунок 7 — Граф экранных состояний",
-    "Рисунок 8 — Поиск и расписание",
-    "Рисунок 9 — Выбор места в рейсе",
-    "Рисунок 10 — Подтверждённая бронь",
-    "Рисунок 11 — Собственные брони",
-    "Рисунок 12 — Рабочее место диспетчера",
-    "Рисунок 13 — Обслуживание станции",
-    "Рисунок 14 — Заявки на ремонт",
-    "Рисунок 15 — Сводка",
-    "Рисунок 16 — Закрытие смены и обслуживания станции",
-    "Рисунок 17 — Мобильный интерфейс, ширина 320 px"
+    "Рисунок 6 — Карта внешних ключей действующей базы Supabase PostgreSQL",
+    "Рисунок 7 — Архитектура прототипа",
+    "Рисунок 8 — Граф экранных состояний",
+    "Рисунок 9 — Сквозной сценарий оформления и возврата билета в кассе",
+    "Рисунок 10 — Поиск и расписание",
+    "Рисунок 11 — Выбор места в рейсе",
+    "Рисунок 12 — Подтверждённая бронь",
+    "Рисунок 13 — Собственные брони",
+    "Рисунок 14 — Рабочее место диспетчера",
+    "Рисунок 15 — Обслуживание станции",
+    "Рисунок 16 — Заявки на ремонт",
+    "Рисунок 17 — Сводка",
+    "Рисунок 18 — Закрытие смены и обслуживания станции",
+    "Рисунок 19 — Мобильный интерфейс, ширина 320 px"
   ],
   "screenshots": [
     "evidence\\screenshots\\01-search.png",
@@ -52,7 +54,7 @@
     "evidence\\screenshots\\10-shift.png",
     "evidence\\screenshots\\09-mobile.png"
   ],
-  "image_count": 17,
+  "image_count": 19,
   "unresolved_blocks": [],
   "debug_image_included": false,
   "geometry_cm": [
@@ -78,6 +80,34 @@
     "size_pt": 14.0,
     "line_spacing": 1.5
   },
+  "code_style": {
+    "font": "Courier New",
+    "size_pt": 10.0
+  },
+  "heading_all_caps": null,
+  "complete_modules": [
+    {
+      "path": "app/src/App.tsx",
+      "lines": 136,
+      "complete": true
+    },
+    {
+      "path": "app/server/db.js",
+      "lines": 54,
+      "complete": true
+    },
+    {
+      "path": "app/server/auth.js",
+      "lines": 28,
+      "complete": true
+    },
+    {
+      "path": "app/src/lib/api.ts",
+      "lines": 38,
+      "complete": true
+    }
+  ],
+  "changed_inputs": [],
   "page_summary": [
     {
       "page": 1,
@@ -87,9 +117,9 @@
     },
     {
       "page": 2,
-      "characters": 2710,
+      "characters": 2805,
       "start": "2 \nСОДЕРЖАНИЕ \nВВЕДЕНИЕ .............................................................................................................. 3 \n1 Описание п",
-      "end": "8 \nПРИЛОЖЕНИЕ Б .................................................................................................. 44 \n "
+      "end": "2 \nПРИЛОЖЕНИЕ Б .................................................................................................. 48 \n "
     },
     {
       "page": 3,
@@ -159,220 +189,244 @@
     },
     {
       "page": 14,
-      "characters": 1608,
+      "characters": 1845,
       "start": "14 \nи одному владельцу. У места может быть несколько исторических билетов, но \nне больше одного активного. \nОбслуживание принадлежит станции и рабочим",
-      "end": "NOT NULL. \nПервичный ключ также подразумевает обязател ьность. Полный текст \nвыбранных SQL-объектов дан в приложении А. "
+      "end": " и типы Условия \nprofiles id uuid — email, name text NN; \ncreated_at timestamptz \nNN \nID из Auth; \nFK в \nauth.users нет "
     },
     {
       "page": 15,
-      "characters": 2816,
-      "start": "15 \nТаблица 1 — Словарь данных новой модели \nТаблица и \nназначение \nКлючевые атрибуты, типы и связи \nprofiles — профиль id uuid PK; email/name text NN",
-      "end": "пускают NULL, \nбез FK; action/entity text NN; entity_id text; before_data/after_data \njsonb; created_at timestamptz NN. "
+      "characters": 1859,
+      "start": "15 \nТаблица PK FK Поля и типы Условия \nuser_roles (user_id \nuuid, role \ntext) \nuser_id, assigned_by \n→ profiles \nassigned_at \ntimestamptz NN \nrole CHE",
+      "end": "rvice_days \nrole text NN; \nopened_at timestamptz \nNN; closed_at \ntimestamptz NULL \nОдна \nоткрытая \nсмена на \nсотрудника "
     },
     {
       "page": 16,
-      "characters": 271,
-      "start": "16 \n4 Физическая модель БД \n4.1 Отображение модели в PostgreSQL \nФизическая модель прикладной схемы приведена на рисунках 3 –5. \nТаблицы связаны внешн",
-      "end": "ми ключами; отдельный идентификатор рейса \nотличается от номера поезда. \n \nРисунок 3 — Физическая ER-модель: перевозка \n"
+      "characters": 997,
+      "start": "16 \nТаблица PK FK Поля и типы Условия \ndrafts id uuid shift_id → shifts; \nuser_id → profiles \ncontent jsonb NN; \nstatus text NN; \ncreated_at timestamp",
+      "end": " \nentity text NN; \nbefore_data, after_data \njsonb; created_at \ntimestamptz NN \nИндекс по \ncreated_at; \nactor_id без \nFK "
     },
     {
       "page": 17,
-      "characters": 65,
-      "start": "17 \n \nРисунок 4 — Физическая ER-модель: билеты и работа станции \n",
-      "end": "17 \n \nРисунок 4 — Физическая ER-модель: билеты и работа станции \n"
+      "characters": 271,
+      "start": "17 \n4 Физическая модель БД \n4.1 Отображение модели в PostgreSQL \nФизическая модель прикладной схемы приведена на рисунках 3 –5. \nТаблицы связаны внешн",
+      "end": "ми ключами; отдельный идентификатор рейса \nотличается от номера поезда. \n \nРисунок 3 — Физическая ER-модель: перевозка \n"
     },
     {
       "page": 18,
-      "characters": 588,
-      "start": "18 \n \nРисунок 5 — Физическая ER-модель: профили и аудит \nТехнический архив legacy_records хранится отдельно от 17 таблиц новой \nмодели. Он содержит ис",
-      "end": " определяет 17 таблиц, 7 функций и 1 процедуру. \nОблачная инвентаризация от 09.12.2026 показывает 18 таблиц: 17 таблиц \n"
+      "characters": 65,
+      "start": "18 \n \nРисунок 4 — Физическая ER-модель: билеты и работа станции \n",
+      "end": "18 \n \nРисунок 4 — Физическая ER-модель: билеты и работа станции \n"
     },
     {
       "page": 19,
-      "characters": 2131,
-      "start": "19 \nмодели и legacy_records. Восстановление резервной копии в отдельную \nлокальную БД подтвердил о 18 таблиц, 42 рейса, 986 мест и 50 архивных \nзаписе",
-      "end": "тивной брони и смены; trips_public_search \nдля поиска; bookings_owner_created для кабинета; audit_created \nдля журнала. "
+      "characters": 657,
+      "start": "19 \n \nРисунок 5 — Физическая ER-модель: профили и аудит \nТехнический архив legacy_records хранится отдельно от 17 таблиц новой \nмодели. Он содержит ис",
+      "end": "хив, и 34 ограничения FK; повторные связи между \nпарой таблиц отмечены числом справа. У audit и legacy_records внешних \n"
     },
     {
       "page": 20,
-      "characters": 2109,
-      "start": "20 \nМеханизм Реализация и назначение \nИзоляция схемы RLS на таблицах; отзыв прав PUBLIC на таблицы, \nпоследовательности и подпрограммы. Прикладная схе",
-      "end": "id \n AND NOT EXISTS(SELECT 1 FROM coursework.bookings b WHERE b.seat_id=s.id AND \nb.status IN ('confirmed','boarded'))) "
+      "characters": 908,
+      "start": "20 \nключей нет. Концептуальные и физические ER -модели на предыдущих \nрисунках объясняют структуру; эта карта подтверждает фактически \nсозданные связи",
+      "end": " билет с рейсом, местом и владельцем, а смену — с \nсотрудником и обслуживанием. CHECK ограничивают допустимые статусы, \n"
     },
     {
       "page": 21,
-      "characters": 1805,
-      "start": "21 \nORDER BY t.departure_at LIMIT 5; \nТаблица 3 — Результат SQL-поиска, первые две из пяти строк \nРейс и маршрут Отправление и тариф \n001А: Санкт-\nПет",
-      "end": "т 09.12.2026 подтверждает архивирование \n50 исходных строк: 1 рейс, 3 билета, 36 мест, 1 смена, 1 маршрут, 3 станции, 1 "
+      "characters": 2229,
+      "start": "21 \nположительную цену и неотрицательные количества. UNIQUE защищают код \nстанции, идентичность отправления, нумерацию мест и повтор \nинвентаризации. ",
+      "end": " единичный локальный прогон, ст оимость создания индекса исключена; \nрезультат не переносится на облачную задержку API. "
     },
     {
       "page": 22,
-      "characters": 659,
-      "start": "22 \nсхема, 2 остановки, 1 ремонт и 1 обслуживание. В legacy_records сохранены \nисходные raw JSON;  станции дополнительно нормализованы. Владельцы \nста",
-      "end": "сленная задержка отдельно \nне измерены. Репликация из облачного Supabase на подп исчика этим опытом \nне подтверждается. "
+      "characters": 1814,
+      "start": "22 \nЗапрос измерения из демонстрации E; до и после индекса условия и \nвременная таблица одинаковы: \nEXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) \nSELECT id",
+      "end": "тправление и тариф \n001А: Санкт-\nПетербург — \nМосковский → \nМосква — \nЛенинградский \n10.12.2026 09:00 МСК; 2900.00 руб. "
     },
     {
       "page": 23,
-      "characters": 470,
-      "start": "23 \n5 Реализация прототипа \n5.1 Архитектура и модули \nВ архитектуре прототипа React/TypeScript обменивается HTTP -\nзапросами с Node.js/Express; сервер",
-      "end": "отделена от клиентского Data API. Вспомогательный Edge \nbootstrap отключён и не входит в действующий маршрут запросов. \n"
+      "characters": 1817,
+      "start": "23 \nРейс и маршрут Отправление и тариф \n001А: Санкт-\nПетербург — \nМосковский → \nМосква — \nЛенинградский \n11.12.2026 09:00 МСК; 2900.00 руб. \nДля индек",
+      "end": "aw JSON; станции дополнительно нормализованы. Владельцы \nстарых билетов не назначались предположительно. Это сохранение "
     },
     {
       "page": 24,
-      "characters": 2030,
-      "start": "24 \nГраница доверия проходит по API. В браузере допустим публичный \nключ аутентификации, но не строка подключения к БД. Сервер получает \nреальный иден",
-      "end": " поля, 401 — недействующая сессия, 403 — нет \nправа или владения, 404 — объект не найден, 409 — конфликт состояния, 503 "
+      "characters": 452,
+      "start": "24 \nисторического архива, а не завершённая нормализованная миграция \nдокументов. \nВ протоколе replication -local.json зафиксированы два изолированных ",
+      "end": "исленная задержка отдельно \nне измерены. Репликация из облачного Supabase на подписчика этим опытом \nне подтверждается. "
     },
     {
       "page": 25,
-      "characters": 790,
-      "start": "25 \n— недоступна БД. Наличие этих ветвей в исходнике устанавливается чтением \nкода; их фактическое выполнение требует отдельного запроса и сохранённог",
-      "end": "ет чужие документы. Полные тексты \nвыбранных собственных модулей, включая главный интерфейс, приведены в \nприложении Б. "
+      "characters": 470,
+      "start": "25 \n5 Реализация прототипа \n5.1 Архитектура и модули \nВ архитектуре прототипа React/TypeScript обменивается HTTP -\nзапросами с Node.js/Express; сервер",
+      "end": "отделена от клиентского Data API. Вспомогательный Edge \nbootstrap отключён и не входит в действующий маршрут запросов. \n"
     },
     {
       "page": 26,
-      "characters": 579,
-      "start": "26 \n6 Описание интерфейса пользователя \n6.1 Формы и граф переходов \nГлавная форма содержит поиск по станциям, дате и номеру поезда. \nКарточка рейса ве",
-      "end": "й и возвратов группирует документы по периоду; цена \nберётся из оформленного билета. Журнал изменений предназначен для \n"
+      "characters": 2031,
+      "start": "26 \nГраница доверия проходит по API. В браузере допустим публичный \nключ а утентификации, но не строка подключения к БД. Сервер получает \nреальный иде",
+      "end": " поля, 401 — недействующая сессия, 403 — нет \nправа или владения, 404 — объект не найден, 409 — конфликт состояния, 503 "
     },
     {
       "page": 27,
-      "characters": 1752,
-      "start": "27 \nпривилегированного контекста. Видимость меню не заменяет проверку \nразрешений на сервере. \n6.2 Руководство по ролям \nПассажир: задать станции и да",
-      "end": "рата выбрать действующий билет до посадки. Перед \nзакрытием смены завершить или удалить сохранённые черновики. Выход из "
+      "characters": 791,
+      "start": "27 \n— недоступна БД. Наличие этих ветвей в исходнике устанавливается чтением \nкода; их фактическое выполнение требует отдельного запроса и сохранённог",
+      "end": "ет чужие документы. Полные тексты \nвыбранных собственных модулей, включая главный интерфейс, приведены в \nприложении Б. "
     },
     {
       "page": 28,
-      "characters": 1921,
-      "start": "28 \nаккаунта использовать только для завершения сеанса, не вместо закрытия \nсмены. \nКонтролёр: открыть свою смену при готовой станции; найти билет и \n",
-      "end": "-03 10 пар конкурентных оформлений: один успех в каждой; отмена \nсвоей брони освобождает место; чужая отмена запрещена. "
+      "characters": 580,
+      "start": "28 \n6 Описание интерфейса пользователя \n6.1 Формы и граф переходов \nГлавная форма содержит поиск по станциям, дате  и номеру поезда. \nКарточка рейса в",
+      "end": "й и возвратов группирует документы по периоду; цена \nберётся из оформленного билета. Журнал изменений предназначен для \n"
     },
     {
       "page": 29,
-      "characters": 2563,
-      "start": "29 \nТребование Действие и ожидаемый результат \nFR-06–07 Публикация создаёт снимок остановок и мест; отмена переводит \nсвязанные активные билеты в trip",
-      "end": " index -performance-local.json, replication -\nlocal.json и backup -restore.json. Замеры относятся к указанным стендам и "
+      "characters": 1754,
+      "start": "29 \nпривилегированного контекста. Видимость меню не заменяе т проверку \nразрешений на сервере. \n6.2 Руководство по ролям \nПассажир: задать станции и д",
+      "end": "рата выбрать действующий билет до посадки. Перед \nзакрытием смены завершить или удалить сохранённые черновики. Выход из "
     },
     {
       "page": 30,
-      "characters": 660,
-      "start": "30 \nмоменту испытания; они не устанавливают SLA и устойчивость пр и \nпромышленной нагрузке. \nФильтры измеренного поиска: Санкт-Петербург → Москва, 10.",
-      "end": "зывают состояние интерфейса; результаты \nсерверных команд оцениваются по протоколам. \n \nРисунок 8 — Поиск и расписание \n"
+      "characters": 1633,
+      "start": "30 \nаккаунта использовать только для завершения сеанса, не вместо закрытия \nсмены. \nКонтролёр: открыть свою смену при готовой станции; на йти билет и ",
+      "end": "cashier, ссылка на \nсмену, цена оформления и время отмены. Отдельная банковская оплата и \nвозврат денег не выполнялись. "
     },
     {
       "page": 31,
-      "characters": 76,
-      "start": "31 \n \nРисунок 9 — Выбор места в рейсе \n \nРисунок 10 — Подтверждённая бронь \n",
-      "end": "31 \n \nРисунок 9 — Выбор места в рейсе \n \nРисунок 10 — Подтверждённая бронь \n"
+      "characters": 74,
+      "start": "31 \n \nРисунок 9 — Сквозной сценарий оформления и возврата билета в кассе \n",
+      "end": "31 \n \nРисунок 9 — Сквозной сценарий оформления и возврата билета в кассе \n"
     },
     {
       "page": 32,
-      "characters": 79,
-      "start": "32 \n \nРисунок 11 — Собственные брони \n \nРисунок 12 — Рабочее место диспетчера \n",
-      "end": "32 \n \nРисунок 11 — Собственные брони \n \nРисунок 12 — Рабочее место диспетчера \n"
+      "characters": 2432,
+      "start": "32 \n6.4 Контрольные примеры и трассировка \nУчебный набор для контроля: минимум два пассажира A/B, сотрудник с \nкаждым разрешённым контекстом, две разн",
+      "end": " \nисключён; найдено 1 отправление. В исходной облачной \nинвентаризации 42 рейса, в предшествующем замере — 40 \nбудущих. "
     },
     {
       "page": 33,
-      "characters": 74,
-      "start": "33 \n \nРисунок 13 — Обслуживание станции \n \nРисунок 14 — Заявки на ремонт \n",
-      "end": "33 \n \nРисунок 13 — Обслуживание станции \n \nРисунок 14 — Заявки на ремонт \n"
+      "characters": 1678,
+      "start": "33 \nПроверка Результат и границы доказательства \nЛокальное время \nHTTP \n20 гостевых запросов, p95 16.29 мс. Исключает облачную сеть и \nзадержку Supaba",
+      "end": "ны на \nрисунках 10 –19. Снимки показывают состояние интерфейса; результаты \nсерверных команд оцениваются по протоколам. "
     },
     {
       "page": 34,
-      "characters": 81,
-      "start": "34 \n \nРисунок 15 — Сводка \n \nРисунок 16 — Закрытие смены и обслуживания станции \n",
-      "end": "34 \n \nРисунок 15 — Сводка \n \nРисунок 16 — Закрытие смены и обслуживания станции \n"
+      "characters": 75,
+      "start": "34 \n \nРисунок 10 — Поиск и расписание \n \nРисунок 11 — Выбор места в рейсе \n",
+      "end": "34 \n \nРисунок 10 — Поиск и расписание \n \nРисунок 11 — Выбор места в рейсе \n"
     },
     {
       "page": 35,
-      "characters": 55,
-      "start": "35 \n \nРисунок 17 — Мобильный интерфейс, ширина 320 px \n",
-      "end": "35 \n \nРисунок 17 — Мобильный интерфейс, ширина 320 px \n"
+      "characters": 75,
+      "start": "35 \n \nРисунок 12 — Подтверждённая бронь \n \nРисунок 13 — Собственные брони \n",
+      "end": "35 \n \nРисунок 12 — Подтверждённая бронь \n \nРисунок 13 — Собственные брони \n"
     },
     {
       "page": 36,
-      "characters": 1229,
-      "start": "36 \nЗАКЛЮЧЕНИЕ \nРазработаны концепция расширенного пассажирского и станционного \nконтура, спецификации вариантов использования и общих требований. \nПр",
-      "end": "рверные \nпротоколы фиксируют отдельн ые сценарии, а не полную приёмку всех \nтребований и длительных бизнес-показателей. "
+      "characters": 82,
+      "start": "36 \n \nРисунок 14 — Рабочее место диспетчера \n \nРисунок 15 — Обслуживание станции \n",
+      "end": "36 \n \nРисунок 14 — Рабочее место диспетчера \n \nРисунок 15 — Обслуживание станции \n"
     },
     {
       "page": 37,
-      "characters": 1564,
-      "start": "37 \nСПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ \n1. Методы и средства проектирования информационных систем и \nтехнологий. Требования к содержанию пояснительной з",
-      "end": "ёт о \nнаучно-исследовательской работе. Структура  и правила оформления. \nНормативы оформления, указанные в задании [1]. "
+      "characters": 60,
+      "start": "37 \n \nРисунок 16 — Заявки на ремонт \n \nРисунок 17 — Сводка \n",
+      "end": "37 \n \nРисунок 16 — Заявки на ремонт \n \nРисунок 17 — Сводка \n"
     },
     {
       "page": 38,
-      "characters": 2622,
-      "start": "38 \nПРИЛОЖЕНИЕ А \nСкрипты создания объектов базы данных \nПриведён основной DDL новой прикладной модели: таблицы, индексы, \nфункции, процедура, триггер",
-      "end": "eme_id uuid NOT NULL REFERENCES schemes(id), \ntrain_number text NOT NULL CHECK(length(trim(train_number)) BETWEEN 1 AND "
+      "characters": 58,
+      "start": "38 \n \nРисунок 18 — Закрытие смены и обслуживания станции \n",
+      "end": "38 \n \nРисунок 18 — Закрытие смены и обслуживания станции \n"
     },
     {
       "page": 39,
-      "characters": 3406,
-      "start": "39 \n20), \n departure_at timestamptz NOT NULL, arrival_at timestamptz NOT NULL \nCHECK(arrival_at>departure_at), departure_station_id uuid NOT NULL REFE",
-      "end": "XISTS bookings_owner_created ON \nbookings(owner_id,created_at DESC); \nCREATE INDEX IF NOT EXISTS trips_public_search ON "
+      "characters": 55,
+      "start": "39 \n \nРисунок 19 — Мобильный интерфейс, ширина 320 px \n",
+      "end": "39 \n \nРисунок 19 — Мобильный интерфейс, ширина 320 px \n"
     },
     {
       "page": 40,
-      "characters": 3196,
-      "start": "40 \ntrips(departure_station_id,arrival_station_id,departure_at) WHERE \nstatus='published'; \nCREATE TABLE IF NOT EXISTS assets ( \n id uuid PRIMARY KEY ",
-      "end": "D)-ARRAY['price','status','cancellation_reason']) THEN \n  RAISE EXCEPTION 'Published trip structure is immutable' USING "
+      "characters": 1229,
+      "start": "40 \nЗАКЛЮЧЕНИЕ \nРазработаны концепция расширенного пассажирского и станционного \nконтура, спецификации вариантов использования и общих требований. \nПр",
+      "end": "ерверные \nпротоколы фиксируют отдельные сценарии, а не полную приёмку всех \nтребований и длительных бизнес-показателей. "
     },
     {
       "page": 41,
-      "characters": 3137,
-      "start": "41 \nERRCODE='P0001'; \n END IF; \n IF OLD.status='cancelled' AND NEW IS DISTINCT FROM OLD THEN RAISE EXCEPTION \n'Cancelled trip is immutable' USING ERRC",
-      "end": "vice.id AND \nclosed_at IS NULL FOR UPDATE; \n IF NOT FOUND THEN RAISE EXCEPTION 'Your open shift at departure station is "
+      "characters": 1564,
+      "start": "41 \nСПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ \n1. Методы и средства проектиро вания информационных систем и \nтехнологий. Требования к содержанию пояснительной ",
+      "end": "чёт о \nнаучно-исследовательской работе. Структура и правила оформления. \nНормативы оформления, указанные в задании [1]. "
     },
     {
       "page": 42,
-      "characters": 3041,
-      "start": "42 \nrequired' USING ERRCODE='P0001'; END IF; \n RETURN v_shift.id; \nEND $$; \n \n-- All ticket operations: trip first, then seat, then booking. Never inv",
-      "end": "med future booking can be cancelled before \nboarding' USING ERRCODE='P0001'; END IF; \n IF p_role='cashier' THEN PERFORM "
+      "characters": 2622,
+      "start": "42 \nПРИЛОЖЕНИЕ А \nСкрипты создания объектов базы данных \nПриведён основной DDL новой прикладной модели: таблицы, индексы, \nфункции, процедура, триггер",
+      "end": "eme_id uuid NOT NULL REFERENCES schemes(id), \ntrain_number text NOT NULL CHECK(length(trim(train_number)) BETWEEN 1 AND "
     },
     {
       "page": 43,
-      "characters": 2161,
-      "start": "43 \ncoursework.require_shift(p_user,p_role,t.departure_station_id); END IF; \n UPDATE coursework.bookings SET status='cancelled',cancelled_at=now() WHE",
-      "end": " \nalter table coursework.legacy_records enable row level security; \nrevoke all on coursework.legacy_records from public "
+      "characters": 3406,
+      "start": "43 \n20), \n departure_at timestamptz NOT NULL, arrival_at timestamptz NOT NULL \nCHECK(arrival_at>departure_at), departure_station_id uuid NOT NULL REFE",
+      "end": "XISTS bookings_owner_created ON \nbookings(owner_id,created_at DESC); \nCREATE INDEX IF NOT EXISTS trips_public_search ON "
     },
     {
       "page": 44,
-      "characters": 2595,
-      "start": "44 \nПРИЛОЖЕНИЕ Б \nТексты собственных программ \nПолностью приведены четыре выбранных собственных модуля: \nглавный компонент интерфейса, слой соединений",
-      "end": "ffect(() => { \n    if (!supabase) return; \n    // Keep this callback synchronous: requests read the session outside the "
+      "characters": 3196,
+      "start": "44 \ntrips(departure_station_id,arrival_station_id,departure_at) WHERE \nstatus='published'; \nCREATE TABLE IF NOT EXISTS assets ( \n id uuid PRIMARY KEY ",
+      "end": "D)-ARRAY['price','status','cancellation_reason']) THEN \n  RAISE EXCEPTION 'Published trip structure is immutable' USING "
     },
     {
       "page": 45,
-      "characters": 2595,
-      "start": "45 \nAuth lock. \n    const { data: { subscription } } = \nsupabase.auth.onAuthStateChange((_event, session) => { \n      setIdentity(session?.user.id ?? ",
-      "end": "defined> \n{ \n    if (!user || actionLock.current) throw new Error('Дождитесь завершения \nоперации или войдите снова.'); "
+      "characters": 3137,
+      "start": "45 \nERRCODE='P0001'; \n END IF; \n IF OLD.status='cancelled' AND NEW IS DISTINCT FROM OLD THEN RAISE EXCEPTION \n'Cancelled trip is immutable' USING ERRC",
+      "end": "vice.id AND \nclosed_at IS NULL FOR UPDATE; \n IF NOT FOUND THEN RAISE EXCEPTION 'Your open shift at departure station is "
     },
     {
       "page": 46,
-      "characters": 3191,
-      "start": "46 \n    actionLock.current = true; setBusy(true); setNotice(null); \n    const owner = identity; \n    try { \n      const result = await request<{ ok: b",
-      "end": ">{availableRoles.map(r => <option key={r} \nvalue={r}>{roleNames[r]}</option>)}</select></label><span>Вы вошли под своей "
+      "characters": 3041,
+      "start": "46 \nrequired' USING ERRCODE='P0001'; END IF; \n RETURN v_shift.id; \nEND $$; \n \n-- All ticket operations: trip first, then seat, then booking. Never inv",
+      "end": "med future booking can be cancelled before \nboarding' USING ERRCODE='P0001'; END IF; \n IF p_role='cashier' THEN PERFORM "
     },
     {
       "page": 47,
-      "characters": 3185,
-      "start": "47 \nучётной записью</span></div></div> : null} \n    <main id=\"main\" className={`container main-content ${role !== 'passenger' \n? 'staff-content' : ''}",
-      "end": "0000, idleTimeoutMillis: 30000, \n    application_name: localTest ? 'coursework_local_test' : 'coursework_api', \n  }; \n} "
+      "characters": 2161,
+      "start": "47 \ncoursework.require_shift(p_user,p_role,t.departure_station_id); END IF; \n UPDATE coursework.bookings SET status='cancelled',cancelled_at=now() WHE",
+      "end": " \nalter table coursework.legacy_records enable row level security; \nrevoke all on coursework.legacy_records from public "
     },
     {
       "page": 48,
-      "characters": 2551,
-      "start": "48 \n \nexport function createPool(connectionString = process.env.DATABASE_URL, \noptions = {}) { \n  const pool = new pg.Pool(poolOptions(connectionStrin",
-      "end": " return assigned.includes('superuser') ? [...ROLES] : ROLES.filter(x => x \n=== 'passenger' || assigned.includes(x)); \n} "
+      "characters": 2595,
+      "start": "48 \nПРИЛОЖЕНИЕ Б \nТексты собственных программ \nПолностью приведены четыре выбранных собственных модуля: \nглавный компонент интерфейса, слой соединений",
+      "end": "ffect(() => { \n    if (!supabase) return; \n    // Keep this callback synchronous: requests read the session outside the "
     },
     {
       "page": 49,
+      "characters": 2595,
+      "start": "49 \nAuth lock. \n    const { data: { subscription } } = \nsupabase.auth.onAuthStateChange((_event, session) => { \n      setIdentity(session?.user.id ?? ",
+      "end": "defined> \n{ \n    if (!user || actionLock.current) throw new Error('Дождитесь завершения \nоперации или войдите снова.'); "
+    },
+    {
+      "page": 50,
+      "characters": 3191,
+      "start": "50 \n    actionLock.current = true; setBusy(true); setNotice(null); \n    const owner = identity; \n    try { \n      const result = await request<{ ok: b",
+      "end": ">{availableRoles.map(r => <option key={r} \nvalue={r}>{roleNames[r]}</option>)}</select></label><span>Вы вошли под своей "
+    },
+    {
+      "page": 51,
+      "characters": 3185,
+      "start": "51 \nучётной записью</span></div></div> : null} \n    <main id=\"main\" className={`container main-content ${role !== 'passenger' \n? 'staff-content' : ''}",
+      "end": "0000, idleTimeoutMillis: 30000, \n    application_name: localTest ? 'coursework_local_test' : 'coursework_api', \n  }; \n} "
+    },
+    {
+      "page": 52,
+      "characters": 2551,
+      "start": "52 \n \nexport function createPool(connectionString = process.env.DATABASE_URL, \noptions = {}) { \n  const pool = new pg.Pool(poolOptions(connectionStrin",
+      "end": " return assigned.includes('superuser') ? [...ROLES] : ROLES.filter(x => x \n=== 'passenger' || assigned.includes(x)); \n} "
+    },
+    {
+      "page": 53,
       "characters": 2310,
-      "start": "49 \n \nexport function authorize(roles, role) { \n  if (!ROLES.includes(role) || !roles.includes(role)) throw new \nHttpError(403, 'Рабочее место не назн",
+      "start": "53 \n \nexport function authorize(roles, role) { \n  if (!ROLES.includes(role) || !roles.includes(role)) throw new \nHttpError(403, 'Рабочее место не назн",
       "end": "y { \n    timeout.removeEventListener('abort', abort); \n    options.signal?.removeEventListener('abort', abort); \n  } \n} "
     }
   ],
-  "visual_review": "pending"
+  "visual_review": "passed: 53 pages rendered and contact sheets inspected; figure 9 and live FK map inspected at full page size"
 }

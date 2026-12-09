@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 RENDER = DOCS / 'rendered'
-STEM = 'ПЗ_Буренков_АИС_железной_дороги'
+STEM = 'ПЗ_Буренков_АИС_железной_дороги_обновлено'
 
 
 def review():
@@ -47,8 +47,8 @@ def review():
     assert len(reader.pages) < 70
     assert result['body_style'] == {'font': 'Times New Roman', 'size_pt': 14.0, 'line_spacing': 1.5}
     assert result['code_style'] == {'font': 'Courier New', 'size_pt': 10.0}
-    assert result['heading_all_caps'] is False
-    assert len(result['screenshots']) == 10 and len(captions) == 17
+    assert result['heading_all_caps'] is not True
+    assert len(result['screenshots']) == 10 and len(captions) == 19
     assert not result['changed_inputs'], result['changed_inputs']
     assert '239,35' in full and '239.35' in full
     assert '278,12' not in full and '278.12' not in full

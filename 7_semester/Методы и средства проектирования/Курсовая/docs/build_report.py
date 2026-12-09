@@ -19,7 +19,7 @@ from report_diagrams import make_diagrams
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
-OUTPUT = ROOT / 'ПЗ_Буренков_АИС_железной_дороги.docx'
+OUTPUT = ROOT / 'ПЗ_Буренков_АИС_железной_дороги_обновлено.docx'
 
 
 def load_json(name):
@@ -134,6 +134,14 @@ class Report:
         ): self.figure(key, f'Рисунок 2{suffix} — Физическая ER-модель: {title}')
         self.para('Технический архив legacy_records хранится отдельно от 17 таблиц новой модели. Он содержит исходные JSON-записи и не участвует в связях действующих билетов; включение архива не увеличивает число предметных сущностей концептуальной модели.')
 
+    def insert_live_schema(self):
+        self.para('Карта действующих внешних ключей представлена на рисунке 6. Она получена запросом к pg_catalog проекта Supabase PostgreSQL, а не только из проектного DDL. На дату снимка в схеме coursework обнаружено 18 таблиц, включая технический архив, и 34 ограничения FK; повторные связи между парой таблиц отмечены числом справа. У audit и legacy_records внешних ключей нет. Концептуальные и физические ER-модели на предыдущих рисунках объясняют структуру; эта карта подтверждает фактически созданные связи.')
+        self.figure(DOCS / 'figures' / 'live_schema.png', 'Рисунок 6 — Карта внешних ключей действующей базы Supabase PostgreSQL', width=16.0)
+
+    def insert_cashier_story(self):
+        self.para(f'Сквозной сценарий кассового рабочего места показан на рисунке {self.figure_no + 1}: в контексте дежурного открыто обслуживание станции, затем в контексте кассира — личная смена. Через это рабочее место выбран опубликованный рейс № 001А и свободное место, оформлена бронь на имя пассажира и проверена запись в журнале. Возврат изменил статус той же записи на «Отменена». Действия выполнены под одной учебной учётной записью с назначенными ролями; в PostgreSQL сохранены канал cashier, ссылка на смену, цена оформления и время отмены. Отдельная банковская оплата и возврат денег не выполнялись.')
+        self.figure(DOCS / 'figures' / 'cashier_story.png', 'Рисунок 19 — Сквозной сценарий оформления и возврата билета в кассе', width=14.8)
+
     def insert_architecture(self):
         self.figure('architecture', 'Рисунок 3 — Архитектура прототипа')
 
@@ -141,25 +149,26 @@ class Report:
         self.figure('screen_graph', 'Рисунок 4 — Граф экранных состояний')
 
     def insert_data_dictionary(self):
-        self.table('Словарь данных новой модели', ['Таблица и назначение', 'Ключевые атрибуты, типы и связи'], [
-            ('profiles — профиль', 'id uuid PK; email/name text NN; created_at timestamptz NN. Идентификатор подтверждается Auth; FK в auth.users отсутствует.'),
-            ('user_roles — роли', '(user_id uuid, role text) PK; user_id/assigned_by FK → profiles; assigned_at timestamptz NN. Роль ограничена CHECK.'),
-            ('stations — станции', 'id uuid PK; code/name text NN; code UNIQUE. Проверяется формат кода.'),
-            ('routes — маршруты', 'id uuid PK; name text NN; created_at timestamptz NN.'),
-            ('route_stops — остановки', '(route_id uuid, position integer) PK; route_id FK → routes; station_id uuid NN FK → stations; UNIQUE(route_id, station_id).'),
-            ('schemes — схемы', 'id uuid PK; name text NN UNIQUE.'),
-            ('scheme_seats — места схемы', 'id uuid PK; scheme_id uuid NN FK → schemes; carriage integer, number/class text NN; UNIQUE(scheme_id, carriage, number).'),
-            ('trips — рейсы', 'id uuid PK; route_id/scheme_id, конечные станции uuid NN FK; train_number text NN; departure_at/arrival_at timestamptz NN; stops jsonb NN; status text NN; price numeric(12,2) NN; created_by FK → profiles. UNIQUE(номер, отправление).'),
-            ('seats — фонд рейса', 'id uuid PK; trip_id uuid NN FK → trips; carriage integer, number/class text NN; UNIQUE(trip_id, carriage, number); UNIQUE(id, trip_id).'),
-            ('bookings — билеты', 'id uuid PK; trip_id/owner_id/created_by uuid NN FK; seat_id uuid NN; (seat_id, trip_id) FK → seats; price numeric(12,2), passenger_name/channel/status NN; shift_id, boarded_by FK допускают NULL; времена timestamptz. Частичный UNIQUE активного места.'),
-            ('service_days — обслуживание', 'id uuid PK; station_id/opened_by uuid NN FK; service_date date NN; checklist jsonb NN; opened_at timestamptz NN, closed_at NULL; UNIQUE(станция, дата).'),
-            ('shifts — смены', 'id uuid PK; user_id/station_id/service_day_id uuid NN FK; role text NN; opened_at timestamptz NN, closed_at NULL; один открытый документ на сотрудника.'),
-            ('drafts — черновики', 'id uuid PK; shift_id/user_id uuid NN FK; content jsonb NN; status text NN; created_at timestamptz NN.'),
-            ('assets — объекты', 'id uuid PK; station_id uuid NN FK; code/name text NN; quantity integer NN ≥ 0; UNIQUE(station_id, code) и UNIQUE(id, station_id).'),
-            ('repairs — ремонт', 'id uuid PK; asset_id/station_id uuid NN, составной FK → assets; description/status text NN; created_by NN и closed_by FK → profiles; resolution/closed_at допускают NULL.'),
-            ('inventories — инвентаризации', 'id uuid PK; (asset_id, station_id) FK → assets; inventory_date date NN; expected_quantity/actual_quantity integer NN ≥ 0; discrepancy GENERATED; created_by uuid NN FK; UNIQUE(станция, объект, дата).'),
-            ('audit — аудит', 'id bigint IDENTITY PK; actor_id uuid и role text допускают NULL, без FK; action/entity text NN; entity_id text; before_data/after_data jsonb; created_at timestamptz NN.'),
-        ])
+        self.table('Ключевые поля и связи таблиц действующей модели',
+            ['Таблица', 'PK', 'FK', 'Поля и типы', 'Условия'], [
+            ('profiles', 'id uuid', '—', 'email, name text NN; created_at timestamptz NN', 'ID из Auth; FK в auth.users нет'),
+            ('user_roles', '(user_id uuid, role text)', 'user_id, assigned_by → profiles', 'assigned_at timestamptz NN', 'role CHECK'),
+            ('stations', 'id uuid', '—', 'code, name text NN', 'code UNIQUE и CHECK формата'),
+            ('routes', 'id uuid', '—', 'name text NN; created_at timestamptz NN', 'name CHECK длины'),
+            ('route_stops', '(route_id uuid, position integer)', 'route_id → routes; station_id → stations', 'station_id uuid NN', '(route_id, station_id) UNIQUE; position > 0'),
+            ('schemes', 'id uuid', '—', 'name text NN', 'name UNIQUE'),
+            ('scheme_seats', 'id uuid', 'scheme_id → schemes', 'carriage integer NN; number, class text NN', '(scheme_id, carriage, number) UNIQUE'),
+            ('trips', 'id uuid', 'route_id → routes; scheme_id → schemes; departure_station_id, arrival_station_id → stations; created_by → profiles', 'train_number, status text NN; departure_at, arrival_at timestamptz NN; stops jsonb NN; price numeric(12,2) NN', '(train_number, departure_at) UNIQUE; arrival > departure; price > 0'),
+            ('seats', 'id uuid', 'trip_id → trips', 'carriage integer NN; number, class text NN', '(trip_id, carriage, number) UNIQUE; (id, trip_id) UNIQUE'),
+            ('bookings', 'id uuid', 'trip_id → trips; (seat_id, trip_id) → seats; owner_id, created_by, boarded_by → profiles; shift_id → shifts', 'passenger_name, channel, status text NN; price numeric(12,2) NN; created_at, cancelled_at, boarded_at timestamptz', 'Частичный UNIQUE активного места; цена > 0; channel/shift CHECK'),
+            ('service_days', 'id uuid', 'station_id → stations; opened_by → profiles', 'service_date date NN; checklist jsonb NN; opened_at timestamptz NN; closed_at timestamptz NULL', '(station_id, service_date) UNIQUE; четыре флага готовности'),
+            ('shifts', 'id uuid', 'user_id → profiles; station_id → stations; service_day_id → service_days', 'role text NN; opened_at timestamptz NN; closed_at timestamptz NULL', 'Одна открытая смена на сотрудника'),
+            ('drafts', 'id uuid', 'shift_id → shifts; user_id → profiles', 'content jsonb NN; status text NN; created_at timestamptz NN', 'status CHECK'),
+            ('assets', 'id uuid', 'station_id → stations', 'code, name text NN; quantity integer NN', '(station_id, code) UNIQUE; quantity ≥ 0'),
+            ('repairs', 'id uuid', 'asset_id, station_id → assets; station_id → stations; created_by, closed_by → profiles', 'description, status text NN; resolution text NULL; created_at, closed_at timestamptz', 'Составной FK объекта; status CHECK'),
+            ('inventories', 'id uuid', 'asset_id, station_id → assets; station_id → stations; created_by → profiles', 'inventory_date date NN; expected_quantity, actual_quantity integer NN; discrepancy integer GENERATED', '(station_id, asset_id, inventory_date) UNIQUE; количества ≥ 0'),
+            ('audit', 'id bigint IDENTITY', '—', 'actor_id uuid NULL; role text NULL; action, entity text NN; before_data, after_data jsonb; created_at timestamptz NN', 'Индекс по created_at; actor_id без FK'),
+        ], widths=(2.4, 2.5, 4.3, 4.4, 2.9))
 
     def insert_sql_inventory(self):
         sql = (ROOT / 'sql/schema.sql').read_text(encoding='utf-8-sig')
@@ -334,21 +343,23 @@ Execution Time={after['Execution Time']}''')
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.first_line_indent = Cm(0)
         return p
 
-    def table(self, title, headers, rows):
+    def table(self, title, headers, rows, widths=None):
         self.table_no += 1
         p = self.para(f'Таблица {self.table_no} — {title}')
         p.paragraph_format.first_line_indent = Cm(0); p.paragraph_format.line_spacing = 1
         p.paragraph_format.space_after = Pt(6); p.paragraph_format.keep_with_next = True
         t = self.doc.add_table(rows=1, cols=len(headers)); t.style = 'Table Grid'
         t.autofit = False
-        for col, width in zip(t.columns, (4.1, 12.4)): col.width = Cm(width)
+        widths = widths or (4.1, 12.4)
+        assert len(widths) == len(headers) and abs(sum(widths)-16.5)<.05
+        for col, width in zip(t.columns, widths): col.width = Cm(width)
         for c, value in zip(t.rows[0].cells, headers): c.text = str(value)
         trpr = t.rows[0]._tr.get_or_add_trPr(); trpr.append(OxmlElement('w:tblHeader'))
         for row in rows:
             for c, value in zip(t.add_row().cells, row): c.text = str(value)
         for i, row in enumerate(t.rows):
             pr = row._tr.get_or_add_trPr(); pr.append(OxmlElement('w:cantSplit'))
-            for cell, width in zip(row.cells, (4.1, 12.4)):
+            for cell, width in zip(row.cells, widths):
                 cell.width = Cm(width)
                 for p in cell.paragraphs:
                     p.style = self.doc.styles['ReportTable']
@@ -401,6 +412,7 @@ Execution Time={after['Execution Time']}''')
         tracked = [DOCS / 'report_body.md', ROOT / 'sql/schema.sql', ROOT / 'app/server/service.js', ROOT / 'app/server/auth.js', ROOT / 'app/server/db.js', ROOT / 'app/src/lib/api.ts', ROOT / 'app/src/App.tsx']
         tracked += sorted((ROOT / 'evidence').glob('*.json'))
         tracked += [ROOT / p for p in getattr(self, 'screenshot_files', [])]
+        tracked += [DOCS / 'figures' / 'cashier_story.png', DOCS / 'figures' / 'live_schema.png']
         manifest = {'output': str(OUTPUT), 'screenshots': getattr(self, 'screenshot_files', []), 'complete_modules': self.module_sources, 'tables': self.table_no, 'figures': self.figure_no, 'input_sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in tracked}}
         (DOCS / 'build_manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
         print(OUTPUT)
