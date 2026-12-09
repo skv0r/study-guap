@@ -1,0 +1,6 @@
+# Generated page renders and extraction caches are local QA artifacts.
+docs/rendered/
+docs/source_extracts/
+**/__pycache__/
+# Database backups contain educational account/history data and stay local.
+evidence/*.dump
