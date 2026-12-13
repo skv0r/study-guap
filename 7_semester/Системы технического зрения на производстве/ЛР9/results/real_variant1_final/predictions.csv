@@ -1,0 +1,337 @@
+﻿image,format,decoded,status,polygon,image_decode_ms
+barcodes-in-low-lights-1.jpg,Code128,40420112863926,correct,"[[75.0, 120.0], [323.0, 120.0], [323.0, 187.0], [73.0, 187.0]]",19.199000002117828
+barcodes-in-strong-light-2.jpg,QR,HTTPS://NUTS.COM/QR/retail_piece/51707477?sku=7030-01,correct,"[[85.0, 91.0], [231.0, 73.0], [249.0, 216.0], [100.0, 234.0]]",3.795700002228841
+barcode-with-shadow-2.jpg,QR,HTTPS://NUTS.COM/QR/retail_piece/45076039?sku=7016-01,correct,"[[244.0, 317.0], [301.0, 30.0], [586.0, 90.0], [535.0, 378.0]]",5.673200001183432
+barcode-with-shadow-3.jpg,QR,HTTPS://NUTS.COM/QR/retail_piece/51707477?sku=7030-01,correct,"[[605.0, 899.0], [818.0, 860.0], [853.0, 1055.0], [631.0, 1095.0]]",46.00340000615688
+barcode-with-shadow-4.jpg,QR,Version 1 QR,correct,"[[1169.0, 261.0], [1408.0, 241.0], [1432.0, 469.0], [1188.0, 488.0]]",59.71089999366086
+barcode-with-shadow-4.jpg,QR,ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789 ABC 123456789,correct,"[[693.0, 272.0], [726.0, 752.0], [225.0, 798.0], [211.0, 330.0]]",59.71089999366086
+barcode-with-shadow-4.jpg,QR,Version 2 QR Code Test Image,correct,"[[1055.0, 724.0], [1352.0, 719.0], [1361.0, 1012.0], [1059.0, 1015.0]]",59.71089999366086
+custom-scan-parameters-8.jpg,QR,http://albtsn.com/ugtezn8,correct,"[[337.0, 329.0], [625.0, 261.0], [725.0, 552.0], [429.0, 637.0]]",17.613000003620982
+dense-barcodes-1.jpg,QR,"QR code (abbreviated from Quick Response Code) is the trademark for a type of matrix barcode (or two-dimensional barcode) first designed in 1994 for the automotive industry in Japan.[1] A barcode is a machine-readable optical label that contains information about the item to which it is attached. In practice, QR codes often contain data for a locator, identifier, or tracker that points to a website or application. A QR code uses four standardized encoding modes (numeric, alphanumeric, byte/binary, and kanji) to store data efficiently; extensions may also be used.[2]
+sdfgksjdflkgjsdkfgiotmbx,cmvbofghjoaasdfaERYYKLLDFGSDFFFFFFFFFFFFFFFFFFFFFFFFDDDDDDDDDSVFB094856JLKSJFGS0DBIUZKL;KSFDF09846JLKSDNFGBLDKSFBHJ0SP98ASDFKthat contains information about the item to which it is attached. In practice, QR codes often contain data for a locator, identifier, or trac",correct,"[[215.0, 237.0], [1402.0, 266.0], [1402.0, 1480.0], [144.0, 1457.0]]",63.74949999735691
+dense-barcodes-2.jpg,QR,"BCD
+001
+2
+SCT
+NDEAFIHH
+Verohallinto
+FI7716603000116809
+EUR1120.52
+
+RF0250172183926630910290
+
+ReqdExctnDt/2017-02-23
+",correct,"[[2066.0, 139.0], [2336.0, 137.0], [2336.0, 407.0], [2066.0, 409.0]]",141.79509999667061
+dense-barcodes-2.jpg,Code128,577166030001168090011205202050172183926630910290170223,correct,"[[366.0, 950.0], [1541.0, 950.0], [1542.0, 1053.0], [366.0, 1053.0]]",141.79509999667061
+dense-barcodes-2.jpg,QR,"BCD
+001
+2
+SCT
+NDEAFIHH
+Verohallinto
+FI7716603000116809
+EUR1120.52
+
+RF2350172183926630910494
+
+ReqdExctnDt/2017-04-23
+",correct,"[[2067.0, 1233.0], [2337.0, 1231.0], [2337.0, 1499.0], [2068.0, 1500.0]]",141.79509999667061
+dense-barcodes-2.jpg,Code128,577166030001168090011205223050172183926630910494170423,correct,"[[365.0, 2113.0], [1541.0, 2113.0], [1541.0, 2222.0], [365.0, 2222.0]]",141.79509999667061
+dense-barcodes-2.jpg,QR,"BCD
+001
+2
+SCT
+NDEAFIHH
+Verohallinto
+FI7716603000116809
+EUR1120.52
+
+RF4450172183926630910698
+
+ReqdExctnDt/2017-06-23
+",correct,"[[2068.0, 2392.0], [2338.0, 2392.0], [2339.0, 2660.0], [2069.0, 2661.0]]",141.79509999667061
+dense-barcodes-2.jpg,Code128,577166030001168090011205244050172183926630910698170623,correct,"[[355.0, 3301.0], [1530.0, 3301.0], [1530.0, 3410.0], [355.0, 3410.0]]",141.79509999667061
+dense-barcodes-3.jpg,QR,"Authorities can verify that this document is true and
+unaltered with a QR reader that checks against Australia's
+ePassport Country Signing Certificate Authority public key.
+This document bears a Visible Digital Seal for a Non-Constrained Environment (VDS-NC), as specified by the International
+Civil Aviation Organization. UVCI means 'Unique Vaccination Certificate Identifier', XM68M6 and RA01.0 are World Health
+Organization codes for COVID-19.
+Authorities can verify that this document is true and
+unaltered with a QR reader that checks against Australia's
+ePassport Country Signing Certificate Authority public key.
+This document bears a Visible Digital Seal for a Non-Constrained Environment (VDS-NC), as specified by the International
+Civil Aviation Organization. UVCI means 'Unique Vaccination Certificate Identifier', XM68M6 and RA01.0 are World Health
+Organization codes for COVID-19.",correct,"[[128.0, 1163.0], [952.0, 1163.0], [952.0, 1987.0], [128.0, 1987.0]]",117.81710000650492
+multiple-symbologies-multiple-barcodes-2.jpg,Code128,Dynamsoft,correct,"[[684.0, 26.0], [684.0, 318.0], [654.0, 318.0], [654.0, 26.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,Code128,Dynamsoft,correct,"[[34.0, 631.0], [326.0, 631.0], [326.0, 659.0], [34.0, 659.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,Code128,Dynamsoft,correct,"[[1325.0, 646.0], [1034.0, 646.0], [1034.0, 675.0], [1325.0, 675.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,Code128,Dynamsoft,correct,"[[684.0, 1291.0], [684.0, 1000.0], [654.0, 1000.0], [654.0, 1291.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[368.0, 1334.0], [368.0, 1403.0], [298.0, 1403.0], [298.0, 1334.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[230.0, 1347.0], [265.0, 1407.0], [204.0, 1442.0], [169.0, 1381.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[488.0, 1385.0], [453.0, 1444.0], [392.0, 1410.0], [427.0, 1350.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[118.0, 1433.0], [179.0, 1468.0], [144.0, 1529.0], [84.0, 1494.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[572.0, 1503.0], [512.0, 1538.0], [477.0, 1477.0], [538.0, 1442.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[59.0, 1559.0], [128.0, 1559.0], [128.0, 1629.0], [59.0, 1628.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[601.0, 1638.0], [531.0, 1638.0], [530.0, 1569.0], [601.0, 1569.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[82.0, 1700.0], [143.0, 1665.0], [178.0, 1726.0], [117.0, 1761.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[542.0, 1765.0], [482.0, 1730.0], [516.0, 1669.0], [577.0, 1704.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[163.0, 1819.0], [197.0, 1761.0], [259.0, 1794.0], [222.0, 1855.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[437.0, 1864.0], [402.0, 1804.0], [463.0, 1768.0], [498.0, 1829.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-2.jpg,QR,Dynamsoft QRCode,correct,"[[290.0, 1874.0], [291.0, 1804.0], [360.0, 1804.0], [361.0, 1874.0]]",44.67409999779193
+multiple-symbologies-multiple-barcodes-5.jpg,QR,"BCD
+001
+2
+SCT
+NDEAFIHH
+Verohallinto
+FI7716603000116809
+EUR1120.52
+
+RF0250172183926630910290
+
+ReqdExctnDt/2017-02-23
+",correct,"[[2066.0, 139.0], [2336.0, 137.0], [2336.0, 407.0], [2066.0, 409.0]]",144.13749999948777
+multiple-symbologies-multiple-barcodes-5.jpg,Code128,577166030001168090011205202050172183926630910290170223,correct,"[[366.0, 950.0], [1541.0, 950.0], [1542.0, 1053.0], [366.0, 1053.0]]",144.13749999948777
+multiple-symbologies-multiple-barcodes-5.jpg,QR,"BCD
+001
+2
+SCT
+NDEAFIHH
+Verohallinto
+FI7716603000116809
+EUR1120.52
+
+RF2350172183926630910494
+
+ReqdExctnDt/2017-04-23
+",correct,"[[2067.0, 1233.0], [2337.0, 1231.0], [2337.0, 1499.0], [2068.0, 1500.0]]",144.13749999948777
+multiple-symbologies-multiple-barcodes-5.jpg,Code128,577166030001168090011205223050172183926630910494170423,correct,"[[365.0, 2113.0], [1541.0, 2113.0], [1541.0, 2222.0], [365.0, 2222.0]]",144.13749999948777
+multiple-symbologies-multiple-barcodes-5.jpg,QR,"BCD
+001
+2
+SCT
+NDEAFIHH
+Verohallinto
+FI7716603000116809
+EUR1120.52
+
+RF4450172183926630910698
+
+ReqdExctnDt/2017-06-23
+",correct,"[[2068.0, 2392.0], [2338.0, 2392.0], [2339.0, 2660.0], [2069.0, 2661.0]]",144.13749999948777
+multiple-symbologies-multiple-barcodes-5.jpg,Code128,577166030001168090011205244050172183926630910698170623,correct,"[[355.0, 3301.0], [1530.0, 3301.0], [1530.0, 3410.0], [355.0, 3410.0]]",144.13749999948777
+multiple-symbologies-multiple-barcodes-8.jpg,QR,http://kuzma.by/catalogue,correct,"[[779.0, 706.0], [780.0, 449.0], [1034.0, 445.0], [1034.0, 708.0]]",108.17539999698056
+multiple-symbologies-multiple-barcodes-10.jpg,QR,http://www.chipdip.ru/,correct,"[[680.0, 57.0], [796.0, 59.0], [801.0, 172.0], [682.0, 172.0]]",21.06120000098599
+multiple-symbologies-multiple-barcodes-11.jpg,Code128,A1B20160919026,correct,"[[170.0, 136.0], [401.0, 136.0], [399.0, 188.0], [169.0, 188.0]]",27.88950000103796
+multiple-symbologies-multiple-barcodes-11.jpg,QR,https://drive.google.com/open?id=0B-fSY1nb4CNIU0Q5a1VPVGM2bG8,correct,"[[220.0, 900.0], [328.0, 903.0], [324.0, 1016.0], [216.0, 1012.0]]",27.88950000103796
+multiple-symbologies-multiple-barcodes-11.jpg,QR,https://itunes.apple.com/us/app/lercenker/id1016339211,correct,"[[437.0, 904.0], [547.0, 907.0], [546.0, 1021.0], [435.0, 1016.0]]",27.88950000103796
+multiple-symbologies-multiple-barcodes-11.jpg,QR,https://drive.google.com/open?id=0B-fSY1nb4CNIN3VqVmMxZlVMMGc,correct,"[[652.0, 916.0], [765.0, 919.0], [765.0, 1034.0], [651.0, 1029.0]]",27.88950000103796
+multiple-symbologies-multiple-barcodes-12.jpg,QR,http://www.chipdip.ru/,correct,"[[3596.0, 158.0], [3906.0, 166.0], [3921.0, 469.0], [3603.0, 467.0]]",217.4689000021317
+off-screen-1.jpg,QR,This is a computer generated QR Code,correct,"[[306.0, 261.0], [2475.0, 387.0], [2232.0, 2295.0], [387.0, 2241.0]]",339.90649999759626
+off-screen-2.png,QR,https://www.dynamsoft.com,correct,"[[303.0, 177.0], [651.0, 189.0], [645.0, 531.0], [285.0, 516.0]]",70.98860000405693
+single-symbology-multiple-barcodes-7.jpg,Code128,HT631F228585,correct,"[[239.0, 140.0], [239.0, 501.0], [214.0, 501.0], [214.0, 142.0]]",14.04779999575112
+single-symbology-multiple-barcodes-7.jpg,Code128,357719001045610,correct,"[[314.0, 140.0], [314.0, 474.0], [284.0, 474.0], [284.0, 140.0]]",14.04779999575112
+single-symbology-multiple-barcodes-7.jpg,Code128,99HCE030-00,correct,"[[173.0, 142.0], [173.0, 529.0], [146.0, 529.0], [146.0, 143.0]]",14.04779999575112
+custom-scan-parameters-10.jpg,QR,43445177,correct,"[[453.0, 270.0], [315.0, 462.0], [126.0, 321.0], [264.0, 129.0]]",12.00319999770727
+incomplete-1.jpg,Code128,ST4cSj3vr5_001_v,correct,"[[62.0, 40.0], [584.0, 40.0], [584.0, 113.0], [61.0, 113.0]]",22.636199995758943
+incomplete-1.jpg,Code128,2LCN310007+48000000,correct,"[[59.0, 233.0], [546.0, 233.0], [545.0, 283.0], [58.0, 283.0]]",22.636199995758943
+multiple-symbologies-multiple-barcodes-1.jpeg,QR,"(S)SNSPF2G3TFTSN.MOPF2G3TFTPF9XB0C13005(1S)MTM.SN1S82B8002UUXPF2G3TFT",correct,"[[698.0, 504.0], [776.0, 504.0], [776.0, 581.0], [699.0, 580.0]]",27.46620000107214
+multiple-symbologies-multiple-barcodes-1.jpeg,Code128,SPF2G3TFT,mislocalized,"[[340.0, 530.0], [528.0, 530.0], [528.0, 536.0], [340.0, 536.0]]",27.46620000107214
+single-symbology-multiple-barcodes-8.jpg,Code128,78292798,correct,"[[981.0, 1565.0], [1379.0, 1565.0], [1376.0, 1625.0], [978.0, 1625.0]]",251.85520000377437
+single-symbology-multiple-barcodes-6.jpg,Code128,6RA70826FV620Z+X01,mislocalized,"[[617.0, 1090.0], [617.0, 470.0], [410.0, 460.0], [410.0, 1086.0]]",37.38610000436893
+single-symbology-multiple-barcodes-6.jpg,Code128,1,correct,"[[776.0, 1092.0], [776.0, 974.0], [731.0, 972.0], [731.0, 1092.0]]",37.38610000436893
+single-symbology-multiple-barcodes-3.png,Code128,132324152030,mislocalized,"[[1331.0, 421.0], [1331.0, 622.0], [1326.0, 622.0], [1326.0, 421.0]]",73.69159999507247
+single-symbology-multiple-barcodes-3.png,Code128,700302315030,correct,"[[1103.0, 496.0], [1103.0, 698.0], [1075.0, 697.0], [1075.0, 495.0]]",73.69159999507247
+single-symbology-multiple-barcodes-3.png,Code128,132325661030,mislocalized,"[[1467.0, 527.0], [1467.0, 729.0], [1466.0, 729.0], [1466.0, 527.0]]",73.69159999507247
+batch-scanning-2.jpg,QR,A-68,correct,"[[582.0, 313.0], [697.0, 406.0], [596.0, 516.0], [481.0, 423.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-24,correct,"[[1529.0, 322.0], [1651.0, 402.0], [1569.0, 520.0], [1447.0, 438.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-42,correct,"[[273.0, 323.0], [370.0, 429.0], [256.0, 525.0], [157.0, 420.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0030-Z,correct,"[[2176.0, 327.0], [2287.0, 394.0], [2220.0, 500.0], [2109.0, 432.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-34,correct,"[[1170.0, 337.0], [1319.0, 329.0], [1330.0, 472.0], [1180.0, 478.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-70,correct,"[[2735.0, 361.0], [2878.0, 368.0], [2876.0, 507.0], [2732.0, 500.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-15,correct,"[[3334.0, 361.0], [3472.0, 344.0], [3497.0, 481.0], [3359.0, 498.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0070-Z,correct,"[[1915.0, 362.0], [1951.0, 485.0], [1825.0, 517.0], [1789.0, 393.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-67,correct,"[[1020.0, 403.0], [933.0, 521.0], [810.0, 438.0], [898.0, 319.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-07,correct,"[[3006.0, 427.0], [3088.0, 319.0], [3206.0, 404.0], [3120.0, 514.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0050-B,correct,"[[2537.0, 490.0], [2411.0, 466.0], [2434.0, 344.0], [2560.0, 369.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-40,correct,"[[2786.0, 621.0], [2917.0, 685.0], [2856.0, 813.0], [2725.0, 749.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0070-B,correct,"[[2146.0, 641.0], [2276.0, 645.0], [2273.0, 774.0], [2142.0, 770.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0040-B,correct,"[[2434.0, 671.0], [2554.0, 631.0], [2598.0, 751.0], [2477.0, 792.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-26,correct,"[[3526.0, 683.0], [3478.0, 812.0], [3343.0, 754.0], [3393.0, 626.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-57,correct,"[[3222.0, 689.0], [3157.0, 814.0], [3030.0, 745.0], [3096.0, 621.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-01,correct,"[[689.0, 690.0], [619.0, 824.0], [480.0, 760.0], [551.0, 626.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-19,correct,"[[1341.0, 709.0], [1244.0, 821.0], [1126.0, 725.0], [1225.0, 614.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0080-Z,correct,"[[1962.0, 740.0], [1870.0, 827.0], [1778.0, 735.0], [1870.0, 646.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-49,correct,"[[1015.0, 749.0], [884.0, 828.0], [803.0, 705.0], [934.0, 625.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-11,correct,"[[180.0, 785.0], [187.0, 638.0], [337.0, 637.0], [330.0, 784.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-50,correct,"[[3791.0, 799.0], [3651.0, 770.0], [3672.0, 632.0], [3811.0, 663.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-31,correct,"[[1511.0, 810.0], [1457.0, 674.0], [1597.0, 623.0], [1649.0, 760.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0040-Z,correct,"[[2517.0, 940.0], [2591.0, 1049.0], [2483.0, 1120.0], [2409.0, 1011.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-39,correct,"[[950.0, 943.0], [1008.0, 1081.0], [863.0, 1138.0], [807.0, 998.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-44,correct,"[[3826.0, 961.0], [3832.0, 1103.0], [3693.0, 1101.0], [3688.0, 957.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-63,correct,"[[3048.0, 967.0], [3189.0, 960.0], [3203.0, 1103.0], [3058.0, 1111.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-05,correct,"[[1645.0, 977.0], [1628.0, 1124.0], [1477.0, 1107.0], [1496.0, 959.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-71,correct,"[[113.0, 1026.0], [238.0, 930.0], [330.0, 1042.0], [209.0, 1141.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-65,correct,"[[1369.0, 1026.0], [1263.0, 1134.0], [1152.0, 1031.0], [1259.0, 924.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0090-B,correct,"[[2898.0, 1092.0], [2769.0, 1090.0], [2767.0, 962.0], [2897.0, 963.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-60,correct,"[[483.0, 1109.0], [510.0, 959.0], [663.0, 980.0], [637.0, 1128.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0060-B,correct,"[[2180.0, 1116.0], [2108.0, 1007.0], [2217.0, 939.0], [2289.0, 1048.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0020-Z,correct,"[[1931.0, 1119.0], [1810.0, 1068.0], [1862.0, 949.0], [1982.0, 1000.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-46,correct,"[[900.0, 1256.0], [1008.0, 1364.0], [894.0, 1471.0], [786.0, 1363.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-55,correct,"[[3222.0, 1262.0], [3230.0, 1408.0], [3084.0, 1408.0], [3079.0, 1261.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-72,correct,"[[3876.0, 1292.0], [3828.0, 1425.0], [3697.0, 1366.0], [3745.0, 1233.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-02,correct,"[[1161.0, 1295.0], [1314.0, 1278.0], [1332.0, 1427.0], [1177.0, 1445.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0060-Z,correct,"[[2605.0, 1367.0], [2491.0, 1429.0], [2427.0, 1314.0], [2541.0, 1253.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-62,correct,"[[3389.0, 1395.0], [3398.0, 1250.0], [3543.0, 1265.0], [3534.0, 1411.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0020,correct,"[[1821.0, 1406.0], [1837.0, 1275.0], [1968.0, 1293.0], [1952.0, 1423.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-0010-Z,correct,"[[2166.0, 1428.0], [2139.0, 1299.0], [2268.0, 1275.0], [2294.0, 1404.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-10,correct,"[[2879.0, 1438.0], [2746.0, 1369.0], [2811.0, 1240.0], [2944.0, 1309.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-52,correct,"[[1593.0, 1459.0], [1462.0, 1382.0], [1542.0, 1255.0], [1671.0, 1330.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-64,correct,"[[206.0, 1471.0], [116.0, 1350.0], [245.0, 1256.0], [336.0, 1378.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-61,correct,"[[3725.0, 1565.0], [3870.0, 1577.0], [3866.0, 1723.0], [3721.0, 1712.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-56,correct,"[[3112.0, 1575.0], [3259.0, 1582.0], [3259.0, 1730.0], [3112.0, 1724.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-09,correct,"[[625.0, 1603.0], [640.0, 1759.0], [480.0, 1780.0], [466.0, 1625.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-66,correct,"[[1669.0, 1648.0], [1591.0, 1779.0], [1460.0, 1704.0], [1538.0, 1572.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-08,correct,"[[804.0, 1663.0], [943.0, 1586.0], [1019.0, 1718.0], [879.0, 1797.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-14,correct,"[[2958.0, 1665.0], [2850.0, 1767.0], [2746.0, 1657.0], [2853.0, 1556.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-35,correct,"[[3398.0, 1697.0], [3445.0, 1560.0], [3584.0, 1613.0], [3537.0, 1752.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0100,correct,"[[2475.0, 1727.0], [2471.0, 1594.0], [2604.0, 1595.0], [2607.0, 1728.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0070,correct,"[[2168.0, 1739.0], [2136.0, 1610.0], [2263.0, 1579.0], [2297.0, 1708.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-20,correct,"[[188.0, 1805.0], [110.0, 1671.0], [251.0, 1589.0], [329.0, 1722.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-37,correct,"[[3101.0, 1919.0], [3241.0, 1874.0], [3292.0, 2018.0], [3149.0, 2063.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-29,correct,"[[3711.0, 1940.0], [3838.0, 1870.0], [3910.0, 2003.0], [3782.0, 2072.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-53,correct,"[[3406.0, 1944.0], [3524.0, 1857.0], [3616.0, 1981.0], [3496.0, 2068.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0080-B,correct,"[[1802.0, 1952.0], [1933.0, 1918.0], [1964.0, 2051.0], [1834.0, 2086.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-13,correct,"[[671.0, 2014.0], [559.0, 2136.0], [442.0, 2031.0], [555.0, 1910.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-38,correct,"[[2932.0, 2062.0], [2783.0, 2038.0], [2803.0, 1887.0], [2952.0, 1913.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0050,correct,"[[2600.0, 2075.0], [2475.0, 2025.0], [2523.0, 1899.0], [2647.0, 1948.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-69,correct,"[[1656.0, 2084.0], [1500.0, 2078.0], [1512.0, 1923.0], [1665.0, 1930.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0040,correct,"[[2217.0, 2089.0], [2136.0, 1981.0], [2241.0, 1899.0], [2323.0, 2007.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-16,correct,"[[977.0, 2095.0], [817.0, 2113.0], [808.0, 1956.0], [967.0, 1940.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-45,correct,"[[1248.0, 2121.0], [1123.0, 2029.0], [1220.0, 1901.0], [1345.0, 1993.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-25,correct,"[[245.0, 2133.0], [94.0, 2082.0], [153.0, 1930.0], [303.0, 1981.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-17,correct,"[[3906.0, 2198.0], [3955.0, 2343.0], [3821.0, 2393.0], [3771.0, 2248.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-36,correct,"[[976.0, 2293.0], [966.0, 2454.0], [803.0, 2451.0], [815.0, 2290.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-54,correct,"[[3592.0, 2375.0], [3445.0, 2375.0], [3438.0, 2220.0], [3589.0, 2222.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0030,correct,"[[2518.0, 2405.0], [2479.0, 2271.0], [2608.0, 2235.0], [2647.0, 2367.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-30,correct,"[[2851.0, 2409.0], [2780.0, 2269.0], [2913.0, 2200.0], [2983.0, 2339.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0010,correct,"[[2183.0, 2411.0], [2158.0, 2272.0], [2292.0, 2248.0], [2317.0, 2385.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-59,correct,"[[3190.0, 2412.0], [3093.0, 2291.0], [3205.0, 2195.0], [3304.0, 2316.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0060,correct,"[[1838.0, 2415.0], [1828.0, 2275.0], [1964.0, 2263.0], [1975.0, 2403.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-03,correct,"[[277.0, 2450.0], [116.0, 2466.0], [106.0, 2306.0], [268.0, 2289.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-28,correct,"[[1533.0, 2452.0], [1468.0, 2308.0], [1612.0, 2238.0], [1676.0, 2380.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-48,correct,"[[565.0, 2468.0], [428.0, 2390.0], [514.0, 2246.0], [652.0, 2325.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-21,correct,"[[1203.0, 2474.0], [1134.0, 2330.0], [1276.0, 2255.0], [1346.0, 2398.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-04,correct,"[[1573.0, 2582.0], [1683.0, 2694.0], [1572.0, 2812.0], [1461.0, 2698.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,R-0030-B,correct,"[[2526.0, 2596.0], [2660.0, 2585.0], [2670.0, 2727.0], [2536.0, 2738.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-27,correct,"[[496.0, 2618.0], [652.0, 2657.0], [605.0, 2819.0], [446.0, 2782.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-18,correct,"[[3013.0, 2657.0], [2898.0, 2762.0], [2795.0, 2641.0], [2907.0, 2535.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-23,correct,"[[1329.0, 2678.0], [1255.0, 2826.0], [1113.0, 2756.0], [1187.0, 2609.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0090,correct,"[[2135.0, 2679.0], [2231.0, 2573.0], [2331.0, 2671.0], [2235.0, 2778.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-22,correct,"[[3144.0, 2701.0], [3173.0, 2546.0], [3322.0, 2583.0], [3292.0, 2739.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-33,correct,"[[3553.0, 2717.0], [3435.0, 2615.0], [3528.0, 2497.0], [3644.0, 2599.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-32,correct,"[[781.0, 2724.0], [884.0, 2591.0], [1010.0, 2689.0], [907.0, 2821.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,1-0080,correct,"[[1952.0, 2765.0], [1818.0, 2726.0], [1859.0, 2589.0], [1991.0, 2627.0]]",357.9442999980529
+batch-scanning-2.jpg,QR,A-47,correct,"[[129.0, 2868.0], [102.0, 2709.0], [258.0, 2682.0], [285.0, 2841.0]]",357.9442999980529
+custom-scan-parameters-4.png,QR,"It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct to Heaven, we were all going direct the other way—in short, the period was so far like the present period, that some of its noisiest authorities insisted on its being received, for good or for evil, in the superlative degree of comparison only.
+
+There were a king with a large jaw and a queen with a plain face, on the throne of England; there were a king with a large jaw and a queen with a fair face, on the throne of France. In both countries it was clearer than crystal to the lords of the State preserves of loaves and fishes, that things in general were settled for ever.
+
+It was the year of Our Lord one thousand seven hundred and seventy-five. Spiritual revelations were conceded to England at that favoured period, as at this. Mrs. Southcott had recently attained her five-and-twentieth blessed birthday, of whom a prophetic private in the Life Guards had heralded the sublime appearance by announcing that arrangements were made for the swallowing up of London and Westminster. Even the Cock-lane ghost had been laid only a round dozen of years, after rapping out its messages, as the spirits of this very year last past (supernaturally deficient in originality) rapped out theirs. Mere messages in the earthly order of events had lately come to the English Crown and People, from a congress of British subjects in America: which, strange to relate, have proved more important to the human race than any communications yet received through any of the chickens of the Cock-lane brood.",correct,"[[1281.0, 307.0], [1285.0, 859.0], [719.0, 861.0], [732.0, 283.0]]",72.0694999981788
+single-symbology-multiple-barcodes-2.jpg,QR,A-18,correct,"[[992.0, 77.0], [977.0, 132.0], [917.0, 119.0], [931.0, 63.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-72,correct,"[[563.0, 88.0], [598.0, 136.0], [551.0, 173.0], [515.0, 124.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-61,correct,"[[699.0, 93.0], [718.0, 151.0], [662.0, 171.0], [642.0, 114.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-51,correct,"[[1063.0, 117.0], [1095.0, 72.0], [1145.0, 108.0], [1112.0, 153.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-50,correct,"[[270.0, 156.0], [282.0, 98.0], [341.0, 108.0], [329.0, 167.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-44,correct,"[[445.0, 165.0], [387.0, 149.0], [404.0, 92.0], [462.0, 107.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-29,correct,"[[830.0, 173.0], [778.0, 140.0], [812.0, 88.0], [863.0, 122.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-33,correct,"[[1070.0, 219.0], [1120.0, 256.0], [1083.0, 305.0], [1033.0, 268.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-26,correct,"[[284.0, 222.0], [339.0, 246.0], [316.0, 301.0], [261.0, 278.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-15,correct,"[[155.0, 231.0], [212.0, 247.0], [196.0, 305.0], [139.0, 289.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-35,correct,"[[719.0, 285.0], [659.0, 289.0], [656.0, 228.0], [716.0, 224.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-62,correct,"[[590.0, 287.0], [531.0, 297.0], [522.0, 237.0], [582.0, 227.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-54,correct,"[[930.0, 300.0], [899.0, 247.0], [953.0, 215.0], [983.0, 268.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-53,correct,"[[823.0, 301.0], [770.0, 271.0], [802.0, 217.0], [855.0, 248.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-55,correct,"[[539.0, 357.0], [596.0, 374.0], [579.0, 432.0], [521.0, 414.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-22,correct,"[[1039.0, 364.0], [1101.0, 355.0], [1109.0, 415.0], [1047.0, 425.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-56,correct,"[[718.0, 369.0], [712.0, 429.0], [652.0, 424.0], [658.0, 363.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-07,correct,"[[134.0, 376.0], [189.0, 354.0], [211.0, 409.0], [157.0, 432.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-57,correct,"[[259.0, 400.0], [294.0, 350.0], [342.0, 386.0], [307.0, 434.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-59,correct,"[[982.0, 415.0], [923.0, 433.0], [907.0, 374.0], [967.0, 356.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-37,correct,"[[785.0, 421.0], [784.0, 359.0], [845.0, 359.0], [844.0, 420.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-63,correct,"[[408.0, 432.0], [399.0, 373.0], [457.0, 364.0], [467.0, 423.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,B-68,correct,"[[1049.0, 488.0], [1108.0, 496.0], [1099.0, 554.0], [1040.0, 546.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-38,correct,"[[843.0, 490.0], [846.0, 551.0], [786.0, 555.0], [783.0, 494.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-14,correct,"[[659.0, 492.0], [719.0, 488.0], [722.0, 549.0], [662.0, 553.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-30,correct,"[[925.0, 492.0], [978.0, 522.0], [946.0, 575.0], [895.0, 545.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-70,correct,"[[142.0, 506.0], [200.0, 493.0], [213.0, 551.0], [156.0, 564.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-40,correct,"[[264.0, 543.0], [277.0, 485.0], [335.0, 499.0], [322.0, 558.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-10,correct,"[[598.0, 544.0], [539.0, 557.0], [527.0, 497.0], [585.0, 485.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,R-0090-B,correct,"[[430.0, 556.0], [400.0, 512.0], [444.0, 482.0], [475.0, 526.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,R-0030-B,correct,"[[1053.0, 623.0], [1106.0, 618.0], [1111.0, 671.0], [1057.0, 677.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0060-Z,correct,"[[590.0, 639.0], [570.0, 688.0], [521.0, 667.0], [542.0, 618.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,R-0040-B,correct,"[[342.0, 653.0], [307.0, 692.0], [267.0, 657.0], [302.0, 617.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0050,correct,"[[847.0, 674.0], [794.0, 677.0], [791.0, 624.0], [845.0, 620.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0040-Z,correct,"[[404.0, 678.0], [415.0, 626.0], [467.0, 638.0], [456.0, 690.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0030,correct,"[[927.0, 682.0], [912.0, 632.0], [964.0, 615.0], [979.0, 666.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0100,correct,"[[683.0, 689.0], [650.0, 647.0], [692.0, 614.0], [725.0, 656.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,R-0070-B,correct,"[[162.0, 743.0], [214.0, 752.0], [206.0, 805.0], [153.0, 796.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,R-0050-B,correct,"[[328.0, 755.0], [336.0, 807.0], [284.0, 814.0], [276.0, 762.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0090,correct,"[[1113.0, 760.0], [1097.0, 812.0], [1044.0, 797.0], [1060.0, 745.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,B-52,correct,"[[469.0, 766.0], [444.0, 817.0], [394.0, 793.0], [418.0, 741.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0040,correct,"[[853.0, 779.0], [814.0, 816.0], [778.0, 777.0], [816.0, 741.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0010-Z,correct,"[[571.0, 809.0], [523.0, 788.0], [544.0, 739.0], [592.0, 760.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0010,correct,"[[967.0, 810.0], [914.0, 801.0], [924.0, 749.0], [978.0, 758.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0070,correct,"[[703.0, 811.0], [652.0, 799.0], [664.0, 747.0], [715.0, 760.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0080-Z,correct,"[[307.0, 873.0], [347.0, 906.0], [313.0, 946.0], [273.0, 913.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0020-Z,correct,"[[413.0, 874.0], [463.0, 890.0], [447.0, 940.0], [397.0, 924.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0080,correct,"[[1100.0, 882.0], [1100.0, 936.0], [1045.0, 935.0], [1045.0, 882.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0050-Z,correct,"[[713.0, 884.0], [701.0, 935.0], [650.0, 922.0], [662.0, 872.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-0030-Z,correct,"[[212.0, 890.0], [201.0, 941.0], [149.0, 929.0], [161.0, 878.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,R-0080-B,correct,"[[856.0, 903.0], [819.0, 940.0], [782.0, 902.0], [819.0, 865.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0060,correct,"[[974.0, 932.0], [920.0, 936.0], [917.0, 883.0], [971.0, 879.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,1-0020,correct,"[[545.0, 941.0], [524.0, 892.0], [573.0, 872.0], [594.0, 921.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-24,correct,"[[199.0, 996.0], [209.0, 1055.0], [152.0, 1065.0], [141.0, 1007.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-66,correct,"[[660.0, 1005.0], [719.0, 1008.0], [716.0, 1068.0], [656.0, 1064.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-04,correct,"[[1050.0, 1005.0], [1111.0, 1017.0], [1100.0, 1075.0], [1039.0, 1063.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-52,correct,"[[601.0, 1035.0], [558.0, 1077.0], [517.0, 1033.0], [560.0, 992.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-31,correct,"[[336.0, 1062.0], [278.0, 1075.0], [265.0, 1016.0], [323.0, 1004.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-28,correct,"[[978.0, 1064.0], [918.0, 1066.0], [915.0, 1005.0], [975.0, 1003.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-05,correct,"[[405.0, 1072.0], [393.0, 1013.0], [452.0, 1001.0], [464.0, 1060.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-69,correct,"[[808.0, 1079.0], [776.0, 1028.0], [826.0, 998.0], [859.0, 1048.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-34,correct,"[[170.0, 1117.0], [221.0, 1146.0], [192.0, 1198.0], [141.0, 1168.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-23,correct,"[[1103.0, 1137.0], [1115.0, 1197.0], [1055.0, 1208.0], [1043.0, 1149.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-19,correct,"[[274.0, 1138.0], [333.0, 1141.0], [330.0, 1201.0], [271.0, 1197.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-21,correct,"[[991.0, 1174.0], [939.0, 1205.0], [908.0, 1152.0], [960.0, 1121.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-17,correct,"[[400.0, 1195.0], [397.0, 1135.0], [457.0, 1131.0], [461.0, 1191.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-02,correct,"[[545.0, 1197.0], [522.0, 1141.0], [578.0, 1118.0], [600.0, 1175.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-45,correct,"[[842.0, 1200.0], [782.0, 1189.0], [792.0, 1129.0], [852.0, 1140.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-67,correct,"[[187.0, 1252.0], [220.0, 1301.0], [172.0, 1334.0], [138.0, 1285.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-16,correct,"[[833.0, 1258.0], [857.0, 1314.0], [801.0, 1337.0], [778.0, 1280.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-49,correct,"[[330.0, 1260.0], [336.0, 1320.0], [278.0, 1326.0], [271.0, 1266.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-39,correct,"[[389.0, 1282.0], [441.0, 1253.0], [469.0, 1304.0], [417.0, 1335.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-46,correct,"[[519.0, 1310.0], [544.0, 1256.0], [599.0, 1281.0], [574.0, 1336.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-32,correct,"[[1043.0, 1317.0], [1053.0, 1257.0], [1114.0, 1267.0], [1104.0, 1327.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-36,correct,"[[976.0, 1329.0], [915.0, 1324.0], [918.0, 1263.0], [979.0, 1268.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-08,correct,"[[680.0, 1332.0], [644.0, 1283.0], [691.0, 1246.0], [728.0, 1296.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-13,correct,"[[831.0, 1385.0], [853.0, 1442.0], [797.0, 1464.0], [774.0, 1406.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-01,correct,"[[326.0, 1386.0], [339.0, 1446.0], [281.0, 1458.0], [268.0, 1399.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-09,correct,"[[644.0, 1415.0], [697.0, 1386.0], [727.0, 1439.0], [674.0, 1468.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-60,correct,"[[461.0, 1452.0], [401.0, 1451.0], [401.0, 1392.0], [460.0, 1392.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-48,correct,"[[918.0, 1452.0], [922.0, 1391.0], [984.0, 1396.0], [979.0, 1457.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-68,correct,"[[161.0, 1457.0], [138.0, 1402.0], [193.0, 1380.0], [216.0, 1435.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-27,correct,"[[1074.0, 1465.0], [1033.0, 1418.0], [1079.0, 1379.0], [1120.0, 1425.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-11,correct,"[[329.0, 1520.0], [342.0, 1578.0], [285.0, 1590.0], [271.0, 1533.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-20,correct,"[[715.0, 1524.0], [720.0, 1583.0], [660.0, 1588.0], [655.0, 1527.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-25,correct,"[[849.0, 1534.0], [841.0, 1594.0], [781.0, 1585.0], [788.0, 1525.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-03,correct,"[[974.0, 1534.0], [970.0, 1594.0], [909.0, 1589.0], [914.0, 1528.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-71,correct,"[[386.0, 1547.0], [430.0, 1507.0], [470.0, 1551.0], [427.0, 1591.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-42,correct,"[[158.0, 1571.0], [154.0, 1513.0], [212.0, 1510.0], [215.0, 1569.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-64,correct,"[[529.0, 1586.0], [527.0, 1526.0], [586.0, 1524.0], [589.0, 1585.0]]",72.33799999812618
+single-symbology-multiple-barcodes-2.jpg,QR,A-47,correct,"[[1069.0, 1587.0], [1086.0, 1530.0], [1144.0, 1544.0], [1125.0, 1601.0]]",72.33799999812618
+multiple-symbologies-multiple-barcodes-9.jpg,QR,"(S)SNSPF0UFLRHSN.MOPF0UFLRHPF9XB7625009(1S)MTM.SN1S80WK00F9USPF0UFLRH",correct,"[[795.0, 1091.0], [941.0, 1093.0], [944.0, 1242.0], [796.0, 1239.0]]",53.18319999787491
+multiple-symbologies-multiple-barcodes-9.jpg,Code128,SPF0UFLRH,correct,"[[130.0, 1114.0], [484.0, 1114.0], [484.0, 1190.0], [127.0, 1190.0]]",53.18319999787491
+multiple-symbologies-multiple-barcodes-9.jpg,Code128,PF0UFLRHPF9XB7625009,correct,"[[125.0, 1256.0], [803.0, 1256.0], [804.0, 1289.0], [124.0, 1289.0]]",53.18319999787491
+multiple-symbologies-multiple-barcodes-9.jpg,Code128,1S80WK00F9USPF0UFLRH,correct,"[[121.0, 1348.0], [804.0, 1348.0], [805.0, 1427.0], [118.0, 1427.0]]",53.18319999787491
+single-symbology-multiple-barcodes-1.jpg,Code128,ME301T-1A066A,correct,"[[46.0, 199.0], [390.0, 199.0], [390.0, 223.0], [48.0, 223.0]]",18.338099995162338

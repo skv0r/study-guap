@@ -1,0 +1,28 @@
+Bus 001 Device 002: ID 4c4a:4a55 Jieli Technology USB Composite Device
+USB Composite Device: USB Camer (usb-0000:00:0c.0-1):
+	/dev/video0
+	/dev/video1
+	/dev/media0
+ioctl: VIDIOC_ENUM_FMT
+	Type: Video Capture
+
+	[0]: 'MJPG' (Motion-JPEG, compressed)
+		Size: Discrete 1920x1080
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 1280x720
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 640x480
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 640x360
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 352x288
+			Interval: Discrete 0.040s (25.000 fps)
+	[1]: 'YUYV' (YUYV 4:2:2)
+		Size: Discrete 640x480
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 640x360
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 352x288
+			Interval: Discrete 0.040s (25.000 fps)
+		Size: Discrete 320x240
+			Interval: Discrete 0.040s (25.000 fps)

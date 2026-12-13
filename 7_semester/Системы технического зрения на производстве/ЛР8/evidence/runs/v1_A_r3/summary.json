@@ -1,0 +1,60 @@
+{
+  "arguments": {
+    "video": "data/common_test.avi",
+    "camera": null,
+    "width": 640,
+    "height": 480,
+    "seconds": 60.0,
+    "rate": 30,
+    "pace": "fast",
+    "mode": "blur",
+    "kernel": 5,
+    "threads": 1,
+    "camera_fps": 30,
+    "fourcc": null,
+    "out": "runs/v1_A_r3"
+  },
+  "python": "3.13.5",
+  "opencv": "4.10.0",
+  "numpy": "2.2.4",
+  "machine": "x86_64",
+  "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "opencv_threads": 1,
+  "source_type": "file",
+  "video_sha256": "476aff01419d79cdb57e9209b4b383aed9f52d0770ade34d7a4bb467a22a8a06",
+  "source_properties": {
+    "backend": "FFMPEG",
+    "width": 640.0,
+    "height": 480.0,
+    "fps_reported": 30.0,
+    "frame_count_reported": 600.0,
+    "fourcc": 1196444237
+  },
+  "elapsed_s": 60.000882155,
+  "requested_seconds": 60.0,
+  "completed": true,
+  "interrupted": false,
+  "stop_reason": "duration",
+  "valid_frames": 59508,
+  "read_errors": 0,
+  "file_restarts": 99,
+  "source_shapes": [
+    [
+      640,
+      480
+    ]
+  ],
+  "processed_shape": [
+    640,
+    480
+  ],
+  "fps_effective": 991.7854181922403,
+  "process_median_ms": 0.4243909997967421,
+  "process_p95_ms": 0.5223300499665128,
+  "cycle_median_ms": 0.9778889999552121,
+  "cycle_p95_ms": 1.1729045999800292,
+  "reference_deadline_ms": 33.333333333333336,
+  "cycles_over_deadline_pct": 0.0,
+  "process_cpu_percent": 99.9683255773625,
+  "process_peak_rss_kib_linux": 178584
+}

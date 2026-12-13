@@ -1,0 +1,59 @@
+{
+  "arguments": {
+    "video": null,
+    "camera": "/dev/video0",
+    "width": 640,
+    "height": 480,
+    "seconds": 60.0,
+    "rate": 25.0,
+    "pace": "realtime",
+    "mode": "blur",
+    "kernel": 5,
+    "threads": 1,
+    "camera_fps": 25.0,
+    "fourcc": "MJPG",
+    "out": "runs/usb_r1"
+  },
+  "python": "3.13.5",
+  "opencv": "4.10.0",
+  "numpy": "2.2.4",
+  "machine": "x86_64",
+  "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "opencv_threads": 1,
+  "source_type": "camera",
+  "source_properties": {
+    "backend": "V4L2",
+    "width": 640.0,
+    "height": 480.0,
+    "fps_reported": 25.0,
+    "frame_count_reported": -1.0,
+    "fourcc": 1196444237
+  },
+  "elapsed_s": 60.02202442800001,
+  "requested_seconds": 60.0,
+  "completed": true,
+  "interrupted": false,
+  "stop_reason": "duration",
+  "valid_frames": 1800,
+  "read_errors": 0,
+  "file_restarts": 0,
+  "source_shapes": [
+    [
+      640,
+      480
+    ]
+  ],
+  "processed_shape": [
+    640,
+    480
+  ],
+  "fps_effective": 29.988991826811958,
+  "process_median_ms": 0.5302554999957465,
+  "process_p95_ms": 0.6945370000053684,
+  "cycle_median_ms": 32.12394550000397,
+  "cycle_p95_ms": 36.2404357500111,
+  "reference_deadline_ms": 40.0,
+  "cycles_over_deadline_pct": 0.16666666666666666,
+  "process_cpu_percent": 5.789036817923571,
+  "process_peak_rss_kib_linux": 188588
+}

@@ -1,0 +1,16 @@
+  "process_median_ms": 0.18831499983207323,
+  "process_p95_ms": 0.240347000044494,
+  "cycle_median_ms": 0.7408969997868553,
+  "cycle_p95_ms": 0.8802114000445725,
+  "reference_deadline_ms": 33.333333333333336,
+  "cycles_over_deadline_pct": 0.0,
+  "process_cpu_percent": 99.99771798710171,
+  "process_peak_rss_kib_linux": 183888
+}
+2026-12-07T23:13:15+03:00 DONE v1_B_r3
+
+2026-12-07T23:13:15+03:00 ALL VIDEO RUNS COMPLETE
+ExecMainStatus=0
+ActiveState=active
+SubState=exited
+Результаты перенесены из ВМ.

@@ -1,0 +1,7 @@
+Host: Майкрософт Windows 11 Pro, build 26300, x86-64
+Motherboard: B550M DS3H
+Processor: AMD Ryzen 5 5600X 6-Core Processor             
+RAM: 16 GiB installed
+VirtualBox: 7.2.22r175245
+VM: STZ8-Debian, Debian 13 amd64
+VM settings: 2 vCPU, 4096 MiB RAM, 30 GiB dynamically allocated VDI, NAT, USB xHCI.

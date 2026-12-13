@@ -1,0 +1,7 @@
+ostype="Debian 13 Trixie (64-bit)"
+memory=4096
+cpus=2
+VMState="running"
+"SATA-0-0"="C:\\Users\\skvor\\VirtualBox VMs\\STZ8-Debian\\STZ8-system.vdi"
+nic1="nat"
+xhci="on"

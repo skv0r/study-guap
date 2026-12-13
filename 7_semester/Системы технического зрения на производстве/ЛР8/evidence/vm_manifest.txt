@@ -1,0 +1,15 @@
+Virtual machine: STZ8-Debian, local installation
+Installation date: 2026-12-07
+Official Debian system image: debian-13-generic-amd64.tar.xz, SHA-512:
+1cf1c4659aab62d84b784151dbe42d43263a183fef0115a39c7658a47e96f8149bbc5447a9d56ca3a9229188668578ed5b0868be4dacd46f7d232d5cbf77f4a3  debian-13-generic-amd64.tar.xz
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+Architecture: x86_64
+VirtualBox: 7.2.22r175245
+Python 3.13.5 OpenCV 4.10.0 NumPy 2.2.4
+VM: 2 vCPU, 4096 MiB RAM, 30 GiB dynamically allocated VDI, NAT
+Lab directory: /home/stz/LR8_VM
+Source video SHA256:
+476aff01419d79cdb57e9209b4b383aed9f52d0770ade34d7a4bb467a22a8a06  common_test.avi
+common_test.avi: OK
+
+USB test: Jieli UVC 4c4a:4a55 through VirtualBox xHCI. V4L2 MJPG 640x480, driver 25 fps. In 60.022 s, 1800 successful reads, 0 read errors. Effective rate is measured at the guest program. Device detached from guest after test. See runs/usb_r1/summary.json.

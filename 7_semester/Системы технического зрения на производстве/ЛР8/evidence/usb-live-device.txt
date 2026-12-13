@@ -1,0 +1,11 @@
+Guest: stz8
+Linux x86_64
+oracle
+Bus 001 Device 003: ID 4c4a:4a55 Jieli Technology USB Composite Device
+USB Composite Device: USB Camer (usb-0000:00:0c.0-1):
+	/dev/video0
+	/dev/video1
+	/dev/media0
+Dec 07 23:13:40 stz8 systemd[8122]: Started stz8-live-proof.service - [systemd-run] /usr/bin/python3 /home/stz/LR8_VM/live_usb_preview.py.
+Dec 07 23:14:05 stz8 python3[10055]: device=/dev/video0 backend=V4L2 captured=748 errors=0 usb=Bus 001 Device 003: ID 4c4a:4a55 Jieli Technology USB Composite Device
+Dec 07 23:14:05 stz8 systemd[8122]: stz8-live-proof.service: Consumed 3.494s CPU time, 68.4M memory peak.

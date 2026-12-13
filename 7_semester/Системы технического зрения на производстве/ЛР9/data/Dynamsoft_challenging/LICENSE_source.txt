@@ -1,0 +1,5 @@
+Unless otherwise indicated, images, annotations, metadata, and other dataset content in this repository that Dynamsoft owns or is authorized to license are available under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Dynamsoft-owned tools and code explicitly designated for open reuse are licensed under the MIT License, unless otherwise specified.
+Third-party materials and content subject to different licensing terms remain governed by their applicable licences or notices. These licences do not grant rights to Dynamsoft proprietary SDKs, software components, or trademarks.
+See the applicable licence files and any file-level or directory-level notices for details.
+Copyright © 2026 Dynamsoft Corporation.

@@ -1,0 +1,46 @@
+{
+  "source": "Dynamsoft datasets-from-dynamsoft/challenging-images",
+  "images": 35,
+  "decoded_code_instances": 294,
+  "groups": {
+    "Code128": {
+      "annotated_codes": 60,
+      "correct": 28,
+      "correct_rate": 0.4666666666666667,
+      "wrong": 0,
+      "no_read": 32,
+      "false_positive_decodes": 0,
+      "correct_and_localized_iou_ge_0_50": 24,
+      "correct_but_mislocalized_iou_lt_0_50": 4,
+      "correct_box_iou_median": 0.8484926209481599,
+      "correct_box_iou_mean": 0.727619063479365
+    },
+    "QR": {
+      "annotated_codes": 234,
+      "correct": 220,
+      "correct_rate": 0.9401709401709402,
+      "wrong": 0,
+      "no_read": 14,
+      "false_positive_decodes": 0,
+      "correct_and_localized_iou_ge_0_50": 220,
+      "correct_but_mislocalized_iou_lt_0_50": 0,
+      "correct_box_iou_median": 0.9542101952633436,
+      "correct_box_iou_mean": 0.9536201832240304
+    }
+  },
+  "image_macro_accuracy": {
+    "Code128": 0.6153846153846153,
+    "QR": 0.8421263495276653
+  },
+  "image_decode_ms_median": 48.91910000151256,
+  "image_decode_ms_p95": 345.3178399977332,
+  "opencv": "5.1.0",
+  "zxing_cpp": "3.2.0.post1",
+  "python": "3.12.10",
+  "matching": "exact payload and symbology; the dataset token {GS} is accepted only when ZXing reports GS1 symbology identifier ]C1; polygon IoU is a separate localization check; IoU >= 0.20 spatially associates a non-exact local detection with an erroneous reading",
+  "limitations": [
+    "real photos are from a public mixed-domain collection, not this student's conveyor",
+    "QR instances are concentrated in a few multi-code images; instances are not all independent",
+    "only QR and Code 128 instances are scored; this subset is not a negative-only benchmark"
+  ]
+}

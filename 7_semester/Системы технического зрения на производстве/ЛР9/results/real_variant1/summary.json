@@ -1,0 +1,38 @@
+{
+  "source": "Dynamsoft datasets-from-dynamsoft/challenging-images",
+  "images": 35,
+  "decoded_code_instances": 294,
+  "groups": {
+    "Code128": {
+      "annotated_codes": 60,
+      "correct": 27,
+      "correct_rate": 0.45,
+      "wrong": 1,
+      "no_read": 32,
+      "false_positive_decodes": 0,
+      "correct_box_iou_median": 0.8580199430704388,
+      "correct_box_iou_mean": 0.7276138310567462
+    },
+    "QR": {
+      "annotated_codes": 234,
+      "correct": 219,
+      "correct_rate": 0.9358974358974359,
+      "wrong": 1,
+      "no_read": 14,
+      "false_positive_decodes": 0,
+      "correct_box_iou_median": 0.9541343383784662,
+      "correct_box_iou_mean": 0.9534292966027788
+    }
+  },
+  "image_decode_ms_median": 52.39859999710461,
+  "image_decode_ms_p95": 383.5950200009392,
+  "opencv": "5.1.0",
+  "zxing_cpp": "3.2.0.post1",
+  "python": "3.12.10",
+  "matching": "exact payload and symbology for read success; polygon IoU is a separate localization check; IoU >= 0.20 spatially associates a non-exact local detection with an erroneous reading",
+  "limitations": [
+    "real photos are from a public mixed-domain collection, not this student's conveyor",
+    "QR instances are concentrated in a few multi-code images; instances are not all independent",
+    "only QR and Code 128 instances are scored; this subset is not a negative-only benchmark"
+  ]
+}
